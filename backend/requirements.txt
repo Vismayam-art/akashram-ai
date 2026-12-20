@@ -5,3 +5,4 @@ python-dotenv
 pydantic
 google-genai
 gTTS
+ai4bharat-transliteration
